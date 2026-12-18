@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PAPERCRAFT — The Art of Premium Paper</title>
+    <meta
+      name="description"
+      content="Discover exceptional paper quality for every creative possibility. Artisanal cotton rag, laid stationery, and architectural fine papers by PAPERCRAFT."
+    />
+    <meta property="og:title" content="PAPERCRAFT — The Art of Premium Paper" />
+    <meta
+      property="og:description"
+      content="Discover exceptional paper quality for every creative possibility. Artisanal cotton rag, laid stationery, and architectural fine papers by PAPERCRAFT."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="./assets/icons/papercraft-mark.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <script type="module" src="./js/script.js"></script>
+  </head>
+  <body id="home">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand-wordmark">PAPERCRAFT</a>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#shop" class="nav-link">Shop</a>
+          <a href="#pricing" class="nav-link">Pricing</a>
+          <a href="#about" class="nav-link">About Us</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="./login.html" class="header-auth-link" id="header-login-link">Login</a>
+
+          <div class="header-user-bar" id="header-user-bar" hidden>
+            <span class="header-user-name" id="header-user-name"></span>
+            <button type="button" class="header-logout-btn" id="header-logout-btn">
+              Sign Out
+            </button>
+          </div>
+
+          <button
+            type="button"
+            class="cart-button"
+            id="cart-open-btn"
+            aria-label="Open shopping cart, 0 items"
+            aria-controls="cart-drawer"
+            aria-expanded="false"
+          >
+            <svg
+              class="cart-icon"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <path d="M16 10a4 4 0 0 1-8 0" />
+            </svg>
+            <span class="cart-count tabular" id="cart-count">0</span>
+          </button>
+
+          <button
+            type="button"
+            class="nav-toggle"
+            id="nav-toggle-btn"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Open navigation menu"
+          >
+            <span class="nav-toggle-line" aria-hidden="true"></span>
+            <span class="nav-toggle-line" aria-hidden="true"></span>
+            <span class="nav-toggle-line" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Hamburger Drawer -->
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" aria-hidden="true">
+        <div class="container mobile-nav-inner">
+          <a href="#home" class="mobile-nav-link">Home</a>
+          <a href="#shop" class="mobile-nav-link">Shop</a>
+          <a href="#pricing" class="mobile-nav-link">Pricing</a>
+          <a href="#about" class="mobile-nav-link">About Us</a>
+          <a href="#contact" class="mobile-nav-link">Contact</a>
+          <a href="./login.html" class="mobile-nav-link" id="mobile-login-link">Login</a>
+          <button type="button" class="mobile-nav-link mobile-logout-btn" id="mobile-logout-btn" hidden>
+            Sign Out
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Full-Width Hero Carousel Section -->
+      <section
+        class="hero-carousel"
+        id="hero-carousel"
+        aria-roledescription="carousel"
+        aria-label="Featured PAPERCRAFT paper collections"
+        data-active-slide="0"
+        data-paused="false"
+      >
+        <div class="hero-slides" aria-live="polite">
+          <figure class="hero-slide is-active" data-slide-index="0">
+            <img
+              src="./assets/images/hero-cotton-paper.jpg"
+              alt="Deckle-edge archival ivory cotton rag paper sheets stacked on warm travertine stone"
+              class="hero-slide-img"
+              referrerpolicy="no-referrer"
+            />
+          </figure>
+
+          <figure class="hero-slide" data-slide-index="1">
+            <img
+              src="./assets/images/hero-atelier-stationery.jpg"
+              alt="Linen-bound fine stationery notebooks, cream folded correspondence cards, and brushed brass paperweight"
+              class="hero-slide-img"
+              referrerpolicy="no-referrer"
+            />
+          </figure>
+
+          <figure class="hero-slide" data-slide-index="2">
+            <img
+              src="./assets/images/hero-mill-rolls.jpg"
+              alt="Architectural rolls and wrapped sheet reams in warm alabaster, sand, and oat tones"
+              class="hero-slide-img"
+              referrerpolicy="no-referrer"
+            />
+          </figure>
+        </div>
+
+        <div class="hero-scrim" aria-hidden="true"></div>
+
+        <div class="container hero-foreground">
+          <div class="hero-content">
+            <p class="hero-kicker">Mill Collection · Archival Paper Atelier</p>
+            <h1 class="hero-title">The Art of Premium Paper.</h1>
+            <p class="hero-subtitle">
+              Discover exceptional paper quality for every creative possibility.
+            </p>
+            <div class="hero-actions">
+              <a href="#shop" class="btn btn-primary">Shop Now</a>
+              <a href="#pricing" class="btn btn-secondary">View Packages</a>
+            </div>
+          </div>
+
+          <div class="hero-controls">
+            <div class="carousel-dots" role="tablist" aria-label="Choose hero slide">
+              <button
+                type="button"
+                class="carousel-dot is-active"
+                role="tab"
+                aria-selected="true"
+                aria-label="Slide 1: Archival Cotton Rag"
+                data-slide-to="0"
+              ></button>
+              <button
+                type="button"
+                class="carousel-dot"
+                role="tab"
+                aria-selected="false"
+                aria-label="Slide 2: Atelier Stationery"
+                data-slide-to="1"
+              ></button>
+              <button
+                type="button"
+                class="carousel-dot"
+                role="tab"
+                aria-selected="false"
+                aria-label="Slide 3: Mill Rolls & Reams"
+                data-slide-to="2"
+              ></button>
+            </div>
+
+            <div class="carousel-arrows">
+              <button
+                type="button"
+                class="carousel-arrow"
+                id="hero-prev-btn"
+                aria-label="Previous slide"
+              >
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <polyline points="15 18 9 12 15 6" />
+                </svg>
+              </button>
+              <button
+                type="button"
+                class="carousel-arrow"
+                id="hero-next-btn"
+                aria-label="Next slide"
+              >
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Filtered Products Catalog -->
+      <section id="shop" class="section-band section-shop" aria-labelledby="shop-heading">
+        <div class="container">
+          <div class="shop-toolbar">
+            <div>
+              <p class="eyebrow">Mill Storefront</p>
+              <h2 id="shop-heading" class="section-title">Curated Paper Stocks</h2>
+              <p class="shop-result-summary" id="shop-result-summary" aria-live="polite">
+                Showing all 15 products
+              </p>
+            </div>
+            <button
+              type="button"
+              class="btn btn-secondary btn-sm"
+              id="reset-category-btn"
+              hidden
+            >
+              Reset All Filters
+            </button>
+          </div>
+
+          <div
+            class="category-filter-bar"
+            id="category-filter-bar"
+            role="group"
+            aria-label="Filter products by paper category"
+          ></div>
+
+          <div class="shop-controls-panel" aria-label="Advanced product filters and sorting">
+            <div class="filter-field">
+              <label for="filter-gsm-select" class="filter-label">GSM Weight</label>
+              <select id="filter-gsm-select" class="filter-select">
+                <option value="all">All GSM Weights</option>
+                <option value="40-70">40–70 GSM</option>
+                <option value="80-120">80–120 GSM</option>
+                <option value="130-170">130–170 GSM</option>
+                <option value="180-250">180–250 GSM</option>
+                <option value="250+">250+ GSM</option>
+              </select>
+            </div>
+
+            <div class="filter-field">
+              <label for="filter-size-select" class="filter-label">Paper Size</label>
+              <select id="filter-size-select" class="filter-select">
+                <option value="all">All Sizes</option>
+                <option value="A0">A0 (841 × 1189 mm)</option>
+                <option value="A1">A1 (594 × 841 mm)</option>
+                <option value="A2">A2 (420 × 594 mm)</option>
+                <option value="A3">A3 (297 × 420 mm)</option>
+                <option value="A4">A4 (210 × 297 mm)</option>
+                <option value="A5">A5 (148 × 210 mm)</option>
+                <option value="Custom">Custom dimensions</option>
+              </select>
+            </div>
+
+            <div class="filter-field">
+              <label for="filter-finish-select" class="filter-label">Paper Finish</label>
+              <select id="filter-finish-select" class="filter-select">
+                <option value="all">All Finishes</option>
+                <option value="Matte">Matte</option>
+                <option value="Glossy">Glossy</option>
+                <option value="Smooth">Smooth</option>
+                <option value="Textured">Textured</option>
+              </select>
+            </div>
+
+            <div class="filter-field filter-field-range">
+              <div class="filter-range-header">
+                <label for="filter-price-range" class="filter-label">Price Range</label>
+                <span id="filter-price-value" class="filter-range-value tabular">Up to $65</span>
+              </div>
+              <input
+                type="range"
+                id="filter-price-range"
+                class="filter-range-input"
+                min="14"
+                max="65"
+                step="1"
+                value="65"
+                aria-label="Maximum product price"
+              />
+            </div>
+
+            <div class="filter-field">
+              <label for="shop-sort-select" class="filter-label">Sort By</label>
+              <select id="shop-sort-select" class="filter-select">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="new-arrivals">New Arrivals</option>
+                <option value="best-selling">Best Selling</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="products-grid" id="products-grid"></div>
+
+          <div class="shop-empty-state" id="shop-empty-state" hidden>
+            <p class="shop-empty-title">No papers match these exact criteria.</p>
+            <p class="shop-empty-copy">
+              Try broadening your GSM weight, paper size, finish, or maximum price range.
+            </p>
+            <button type="button" class="btn btn-primary btn-sm" id="empty-reset-btn">
+              Reset All Filters
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing Packages -->
+      <section id="pricing" class="section-band section-pricing" aria-labelledby="pricing-heading">
+        <div class="container">
+          <div class="section-header section-header-center">
+            <p class="eyebrow">Ream Packages</p>
+            <h2 id="pricing-heading" class="section-title">
+              Three A4 mill packages tailored for everyday, studio, and archival printing.
+            </h2>
+            <p class="section-subtitle">
+              Choose a ready-to-dispatch pack graded by GSM density, optical brightness, and sheet count.
+            </p>
+          </div>
+
+          <div class="pricing-grid" id="pricing-grid"></div>
+        </div>
+      </section>
+
+      <!-- About Us -->
+      <section id="about" class="section-band section-about" aria-labelledby="about-heading">
+        <div class="container about-grid">
+          <div>
+            <p class="eyebrow">About Us</p>
+            <h2 id="about-heading" class="section-title">
+              Precision papermaking rooted in natural fiber and quiet restraint.
+            </h2>
+          </div>
+          <div class="about-body">
+            <p class="about-copy">
+              Every sheet leaving the PAPERCRAFT mill is formed with closed-loop spring water
+              filtration, acid-free calcium carbonate buffering, and slow air-loft drying to ensure
+              lasting dimensional stability.
+            </p>
+            <dl class="about-metrics" aria-label="Mill standards">
+              <div>
+                <dt>Weight Spectrum</dt>
+                <dd class="tabular">90–450 GSM</dd>
+              </div>
+              <div>
+                <dt>Permanence</dt>
+                <dd class="tabular">ISO 9706</dd>
+              </div>
+              <div>
+                <dt>Dispatch Window</dt>
+                <dd class="tabular">24–48 Hours</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <p class="footer-wordmark">PAPERCRAFT</p>
+          <p class="footer-note">Fine Paper Manufacturing &amp; Archival Stationery</p>
+        </div>
+        <div class="footer-meta">
+          <a href="mailto:studio@papercraft.example" class="footer-link"
+            >studio@papercraft.example</a
+          >
+          <span aria-hidden="true">·</span>
+          <p>&copy; <span id="current-year">2026</span> PAPERCRAFT. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Slide-over Shopping Cart Drawer -->
+    <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+    <aside
+      class="cart-drawer"
+      id="cart-drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cart-drawer-title"
+      aria-hidden="true"
+    >
+      <div class="cart-drawer-header">
+        <h2 id="cart-drawer-title" class="cart-drawer-title">Shopping Cart</h2>
+        <button
+          type="button"
+          class="cart-close-btn"
+          id="cart-close-btn"
+          aria-label="Close shopping cart"
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="cart-drawer-body" id="cart-items-container">
+        <p class="cart-empty" id="cart-empty-msg">
+          Your cart is currently empty. Add a paper stock below to begin an order.
+        </p>
+        <ul class="cart-items-list" id="cart-items-list" hidden></ul>
+      </div>
+
+      <div class="cart-drawer-footer">
+        <div class="cart-subtotal-row">
+          <span>Subtotal</span>
+          <strong class="tabular" id="cart-subtotal">$0.00</strong>
+        </div>
+        <a href="#shop" class="btn btn-primary cart-action-btn" id="cart-browse-link">
+          Browse Paper Stocks
+        </a>
+      </div>
+    </aside>
+
+    <!-- Product Details Modal -->
+    <div class="modal-backdrop" id="product-modal-backdrop" hidden></div>
+    <section
+      class="product-modal"
+      id="product-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-product-name"
+      aria-hidden="true"
+    >
+      <div class="product-modal-card">
+        <button
+          type="button"
+          class="modal-close-btn"
+          id="product-modal-close"
+          aria-label="Close product details"
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+
+        <div class="product-modal-media">
+          <img
+            src="./assets/products/cat-copier-paper.jpg"
+            alt=""
+            class="product-modal-img"
+            id="modal-product-img"
+            referrerpolicy="no-referrer"
+          />
+        </div>
+
+        <div class="product-modal-body">
+          <p class="paper-meta" id="modal-product-type">Copier Paper</p>
+          <h2 class="product-modal-title" id="modal-product-name">Premium A4 Copier Paper</h2>
+          <div class="product-rating" id="modal-product-rating"></div>
+
+          <div class="product-pricing modal-pricing">
+            <span class="paper-price tabular" id="modal-product-price">$14.00</span>
+            <span class="paper-original-price tabular" id="modal-product-original">$18.00</span>
+            <span class="paper-discount" id="modal-product-discount">22% off</span>
+          </div>
+
+          <p class="product-modal-desc" id="modal-product-desc"></p>
+
+          <dl class="modal-specs-grid">
+            <div class="modal-spec-item">
+              <dt>Paper Weight</dt>
+              <dd class="tabular" id="modal-spec-gsm">80 GSM</dd>
+            </div>
+            <div class="modal-spec-item">
+              <dt>Dimensions</dt>
+              <dd class="tabular" id="modal-spec-dim">210 × 297 mm</dd>
+            </div>
+            <div class="modal-spec-item">
+              <dt>Sheet Quantity</dt>
+              <dd class="tabular" id="modal-spec-qty">500 Sheets</dd>
+            </div>
+            <div class="modal-spec-item">
+              <dt>Paper Type</dt>
+              <dd id="modal-spec-type">Copier Paper</dd>
+            </div>
+          </dl>
+
+          <button type="button" class="btn btn-primary modal-add-btn" id="modal-add-to-cart">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Package Contents Modal -->
+    <div class="modal-backdrop" id="package-modal-backdrop" hidden></div>
+    <section
+      class="product-modal package-modal"
+      id="package-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="pkg-modal-title"
+      aria-hidden="true"
+    >
+      <div class="product-modal-card package-modal-card">
+        <button
+          type="button"
+          class="modal-close-btn"
+          id="package-modal-close"
+          aria-label="Close package details"
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+
+        <div class="product-modal-media">
+          <img
+            src="./assets/products/pkg-professional.jpg"
+            alt=""
+            class="product-modal-img"
+            id="pkg-modal-img"
+            referrerpolicy="no-referrer"
+          />
+        </div>
+
+        <div class="product-modal-body">
+          <div class="pkg-modal-top">
+            <p class="paper-meta" id="pkg-modal-tier">Package 2</p>
+            <span class="popular-badge" id="pkg-modal-badge" hidden>Most Popular</span>
+          </div>
+          <h2 class="product-modal-title" id="pkg-modal-title">Professional Paper Package</h2>
+
+          <div class="pkg-modal-price-row">
+            <span class="pkg-modal-price tabular" id="pkg-modal-price">₹499</span>
+            <span class="pkg-modal-unit" id="pkg-modal-unit">1,000 sheets · 80 GSM</span>
+          </div>
+
+          <p class="product-modal-desc" id="pkg-modal-desc"></p>
+
+          <div class="pkg-contents-box">
+            <h3 class="pkg-contents-heading">What is included in this package</h3>
+            <ul class="pkg-contents-list" id="pkg-modal-contents"></ul>
+          </div>
+
+          <button type="button" class="btn btn-primary modal-add-btn" id="pkg-modal-add-to-cart">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Add-to-Cart Success Notification Toast -->
+    <div
+      class="cart-toast"
+      id="cart-toast"
+      role="status"
+      aria-live="polite"
+      aria-hidden="true"
+    >
+      <svg
+        class="cart-toast-icon"
+        width="18"
+        height="18"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <polyline points="20 6 9 17 4 12" />
+      </svg>
+      <p class="cart-toast-message" id="cart-toast-message">Added to cart</p>
+      <button type="button" class="cart-toast-action" id="cart-toast-view-btn">View Cart</button>
+    </div>
+  </body>
+</html>
